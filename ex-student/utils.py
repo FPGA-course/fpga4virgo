@@ -49,9 +49,7 @@ def load_data(input_dir, nfiles=100, target_shape=64, normalize=True):
     time_series_list = []
 
     # Loop on input files and read data
-    counter=0
     for fname in files_to_load:
-        counter=counter+1
         path = os.path.join(input_dir, fname)
         ts = TimeSeries.read(path)
         array = np.array(ts)
