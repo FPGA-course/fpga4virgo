@@ -36,6 +36,8 @@ def load_data(input_dir, nfiles=100, target_shape=64, normalize=True):
         NSPLITS=4096
     elif target_shape == 16:
         NSPLITS=8192
+    elif target_shape == 8:
+        NSPLITS=16384
     else:
         raise ValueError("The target shape is too small! Please choose a larger value!")
     
